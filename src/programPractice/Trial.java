@@ -1,0 +1,17 @@
+package programPractice;
+
+import java.util.Scanner;
+
+public class Trial {
+public static void main(String[] args) {
+	
+	System.out.println("HEllo world");
+			
+			
+	
+	
+	
+}
+}
+
+
